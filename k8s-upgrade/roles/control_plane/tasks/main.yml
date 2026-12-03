@@ -30,7 +30,7 @@
 - name: Hold kubeadm, kubelet, kubectl after upgrade
   shell: |
     sudo apt-mark hold kubeadm kubelet kubectl
-  become: yes    
+  become: yes
 
 - name: Restart kubelet
   systemd:

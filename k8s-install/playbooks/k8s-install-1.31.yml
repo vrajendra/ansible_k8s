@@ -88,7 +88,7 @@
       containerd config default > /etc/containerd/config.toml
     args:
       creates: /etc/containerd/config.toml
-  
+
   # - name: Ensure containerd uses systemd cgroups
   #   block:
   #     - name: Replace SystemdCgroup = false with true in the existing section
@@ -101,7 +101,7 @@
   #       replace:
   #         path: /etc/containerd/config.toml
   #         regexp: '^(?P<pre>\s*sandbox_image\s*=).*'
-  #         replace: '\g<pre> "registry.k8s.io/pause:3.10"'      
+  #         replace: '\g<pre> "registry.k8s.io/pause:3.10"'
 
   #   notify:
   #     - Restart containerd
@@ -259,7 +259,7 @@
       group: ubuntu
       mode: 0600
     when: inventory_hostname in groups['k8s_control_plane']
-  
+
 
   #################################################
   # Wait for API server ready

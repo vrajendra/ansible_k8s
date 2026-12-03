@@ -101,4 +101,4 @@
             name: rollback
         - name: Debug host during rollback
           debug:
-            msg: "Rolling back on {{ inventory_hostname }}"                
+            msg: "Rolling back on {{ inventory_hostname }}"
